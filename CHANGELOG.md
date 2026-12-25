@@ -14,6 +14,12 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-25
+
+### Security
+
+- Updated `Cargo.lock` to resolve `zstd-safe` (RUSTSEC-2026-0397/0404/0405) and yanked `serde`/`pin-project-lite` crates; updated `deny.toml` and CI audit ignores for unmaintained `chrono` and `humantime`.
+
 ### Added
 
 ### Changed
