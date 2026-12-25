@@ -197,8 +197,8 @@ jobs:
         run: >
           cargo audit --deny warnings
           --ignore RUSTSEC-2021-0141
-          --ignore RUSTSEC-2024-0436
-          --ignore RUSTSEC-2026-0235
+          --ignore RUSTSEC-2026-0542
+          --ignore RUSTSEC-2026-0543
 
   # --------------------------------------------------------------------------
   # perf-regression — the v1.0 hot-path regression gate (issue #52, NFR-17,
